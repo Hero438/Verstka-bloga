@@ -1,0 +1,22 @@
+mixin topic-card(type, topic, image)
+   .main__card
+      .main__card-img
+         img.main__card-picture(src=image alt="Изображения")
+      .main__card-type=type
+      .main__card-topic=topic
+      .main__card-user
+         span.main__card-author Niek Bove
+         span.main__card-date  November 29, 2025.
+         span.main__card-views  267228K Views
+      .main__card-description This photo was captured using professional equipment with perfect exposure settings. The composition follows the rule of thirds with careful attention to lighting conditions.
+main
+   .main
+      +topic-card("Punk Rock", "Things to do in London", "../media/png/1.png")
+      +topic-card("Lifestyle", "The Look: Perfect Balance", "../media/png/2.png")
+      +topic-card("Style", "A day in New York", "../media/png/3.png")
+      +topic-card("Style", "The most excellent cafe", "../media/png/4.png")
+      +topic-card("Style", "Good Culture", "../media/png/5.png")
+      +topic-card("Style", "The best profession in the World", "../media/png/6.png")
+      +topic-card("Society", "Places for Gatherings", "../media/png/7.png")
+      +topic-card("Sunlight", "Beautiful places in Mexico", "../media/png/8.png")
+      +topic-card("Cyberpunk", "What awaits us in the future?", "../media/png/9.png")
